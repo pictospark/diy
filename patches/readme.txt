@@ -1,0 +1,1 @@
+This folder contains SVG files for creating patches. Open the SVG into Inkscape and export it with Inkstitch for your desired machine. I use a Brother PE800, so all my designs fit within the 5" x 7" embroidery area. All folders also include a simulated image of what the final patch might look like.
